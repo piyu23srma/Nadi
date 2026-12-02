@@ -1,0 +1,18 @@
+---
+description: SwiftUI view conventions, Sanskrit mode, theming, and accessibility for NadiShuddhi
+globs: NadiShuddhi/Views/**/*.swift
+alwaysApply: false
+---
+
+# SwiftUI Views, Theming & Accessibility
+
+- **State & Navigation**:
+  - Instantiate `@Observable` ViewModels with `@State private var viewModel = ...` (do not use `@StateObject` or `@ObservedObject`).
+  - Respect app-level `.applyTheme(...)` (`ThemeModifier`), except `PracticeView` and `WelcomeView`, which intentionally enforce deep slate-navy dark backgrounds for distraction-free meditation.
+- **Sanskrit Mode**:
+  - Always use `.displayName(sanskritMode:)` on `PracticeType`, `BreathingPhase`, `ActiveNostril`, and capacity metrics so users can toggle between English and Sanskrit terminology (`Puraka`, `Antar Kumbhaka`, `Rechaka`, `Bahya Kumbhaka`, `Ida Nadi`, `Pingala Nadi`, `Sushumna Nadi`).
+- **Design & Components**:
+  - Reuse shared tokens & components in `NadiShuddhi/Views/Components/` (`DesignSystem`, `LotusLogo`, `BreathingRing`, `CircularProgress`, `StatCard`, `SessionRow`, `ThemeModifier`).
+  - Use rounded typography (`.design: .rounded`) with `.monospacedDigit()` on timers/counters and `.serif` for Sanskrit accents.
+- **Accessibility**:
+  - Maintain clear VoiceOver accessibility labels/hints and Dynamic Type-compatible system text styles (`.body`, `.headline`, `.subheadline`, `.caption`, etc.) on interactive controls, timers, and charts.

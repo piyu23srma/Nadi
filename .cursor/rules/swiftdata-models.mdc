@@ -1,0 +1,23 @@
+---
+description: SwiftData persistence schema, enum serialization, and pranayama ratio safety rules
+globs:
+  - NadiShuddhi/Models/**/*.swift
+  - NadiShuddhi/Services/SessionRepository.swift
+alwaysApply: false
+---
+
+# SwiftData Models & Domain Rules
+
+- **Schema Registration**:
+  - Every `@Model` class (`PracticeSession`, `UserPreferences`, `BreathingCapacity`) must be included in the `Schema([...])` array in **both** `SessionRepository.init()` (persistent SQLite store) and `SessionRepository.init(inMemory:)` (in-memory store).
+- **Enum Persistence**:
+  - Persist enum fields as `String` properties (e.g., `practiceTypeString`, `audioStyleString`, `themeString`, `animationStyleString`) and expose strongly typed computed getters/setters with safe defaults.
+- **Preferences Access**:
+  - `SessionRepository.fetchPreferences()` must always return a valid `UserPreferences` instance, inserting and saving a default instance if none exists.
+- **Pranayama Safety Validation**:
+  - Preserve `BreathingRatio.validationStatus` constraints:
+    - Minimum `2` seconds for `inhale` and `exhale`.
+    - Maximum `30` seconds for `inhale`/`exhale`, and `60` seconds for `holdIn`/`holdOut`.
+    - Emit `.warning(...)` whenever `holdIn > inhale * 4` or `holdOut > inhale * 4`.
+- **Estimation Consistency**:
+  - Keep `BreathingPreset.estimatedDurationDescription` aligned with `BreathingEngine.generateSteps(for:ratio:)` (for example, `nadiShodhana` and `anulomVilom` execute two nostril cycles per round).

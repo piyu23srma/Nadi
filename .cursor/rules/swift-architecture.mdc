@@ -1,0 +1,23 @@
+---
+description: Swift 6 MVVM architecture, concurrency, and service design conventions for NadiShuddhi
+globs: NadiShuddhi/**/*.swift
+alwaysApply: false
+---
+
+# Swift 6 Architecture & Concurrency
+
+- **MVVM + Services**:
+  - Views (`NadiShuddhi/Views/`) must remain declarative and delegate business logic and state to `@Observable` ViewModels (`NadiShuddhi/ViewModels/`) or `Services/`.
+  - ViewModels are `@Observable @MainActor public final class` (using the `Observation` framework, not `ObservableObject`/`@Published`).
+  - Inject `SessionRepository = .shared` in ViewModel initializers so tests can pass `SessionRepository(inMemory: true)`.
+- **Strict Concurrency (`SWIFT_VERSION = 6.0`)**:
+  - Mark UI-facing singletons (`SessionRepository`, `AudioManager`) and ViewModels `@MainActor`.
+  - Keep pure value types (`PracticeType`, `BreathingRatio`, `BreathingPreset`) `Sendable`.
+  - Any heavy background computation (such as `AudioManager.generateAndCacheWav` / `createWavData`) must be `nonisolated` and static so it can run safely inside `Task.detached`.
+- **Decoupled `BreathingEngine`**:
+  - Never couple `BreathingEngine` to `SwiftUI`, `Combine`, or `Timer`.
+  - All sequence timing inside `BreathingEngine` must advance via `tick()` and expose callbacks (`onPhaseChange`, `onNostrilChange`, `onRoundChange`, `onCompletion`).
+  - `PracticeViewModel` owns the 1-second `Timer` and bridges `BreathingEngine` callbacks back to `@MainActor` state, `AudioManager`, and `HapticManager`.
+- **Programmatic Audio & Graphics**:
+  - Generate bell sounds mathematically in `AudioManager` as 16-bit mono PCM WAV files in `temporaryDirectory` rather than adding bundled audio files.
+  - Render icons/animations programmatically with SwiftUI shapes (`LotusLogo`, `BreathingRing`, `CircularProgress`).

@@ -1,0 +1,17 @@
+---
+description: Unit testing conventions for BreathingEngine, sequences, SwiftData, and capacity tests
+globs: NadiShuddhiTests/**/*.swift
+alwaysApply: false
+---
+
+# NadiShuddhi Testing Rules
+
+- **Framework**: Use `XCTest` with `@testable import NadiShuddhi`.
+- **Deterministic Engine Tests**:
+  - Test `BreathingEngine` synchronously using `engine.start()`, `engine.tick()`, `engine.skipPhase()`, and `BreathingEngine.generateSteps(for:ratio:)`.
+  - Never use `sleep`, `Task.sleep`, or real `Timer` expectations for engine progression tests.
+- **Isolated SwiftData Tests**:
+  - Always initialize `SessionRepository(inMemory: true)` inside `@MainActor` test classes/methods so tests never read or mutate on-disk user data.
+  - Clean up repository references in `tearDown()`.
+- **File Registration**:
+  - Whenever adding a new test file under `NadiShuddhiTests/`, add its path to `test_sources` in `generate_project.py` and re-run `python3 generate_project.py`.

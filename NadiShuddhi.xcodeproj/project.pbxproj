@@ -1,0 +1,629 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		ADDB74E008A05906075F7E0F /* BreathingCapacity.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E069325A8C1A4180E8 /* BreathingCapacity.swift */; };
+		ADDB74E00E62348EDB42857F /* SessionRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0CF836E59A436FE0A /* SessionRow.swift */; };
+		ADDB74E010E74D74BFF8E714 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E08BB8842EF4EFB238 /* AudioManager.swift */; };
+		ADDB74E026FDC13C92A9C4C3 /* CapacityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0CA78F27CC284C9C7 /* CapacityTests.swift */; };
+		ADDB74E02D7E7513635E5CDF /* PracticeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0E75C73744E846761 /* PracticeViewModel.swift */; };
+		ADDB74E03325DFA07801F246 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E08888C354709879C2 /* WelcomeView.swift */; };
+		ADDB74E03338E72D156EEBD0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ADDB74E01975CD78198E4F94 /* Assets.xcassets */; };
+		ADDB74E035F0E1D256621F4F /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0CB60C7BFE8CA7D5E /* HomeView.swift */; };
+		ADDB74E03ECFE9E9369E063B /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0625FFD81BF469700 /* HapticManager.swift */; };
+		ADDB74E03FC2070ABEF9C303 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E074EAF3A141760148 /* DesignSystem.swift */; };
+		ADDB74E043D46DF54F36B92B /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0DC38DEF259128F34 /* NotificationManager.swift */; };
+		ADDB74E0441B0BC39D9DB203 /* BreathingEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0B248FE49C3F24A91 /* BreathingEngineTests.swift */; };
+		ADDB74E04BE1DAD1B08F228C /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0EEB7BF60FC649EE0 /* SettingsViewModel.swift */; };
+		ADDB74E05101ABA70119B47B /* SessionRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0D248057ACD48BEBC /* SessionRepositoryTests.swift */; };
+		ADDB74E063CE997BB6DA1DE6 /* BreathingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E081C15CB73F23CDA4 /* BreathingEngine.swift */; };
+		ADDB74E0654C30CDBC23E88F /* UserPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0C58A060B23D28A1D /* UserPreferences.swift */; };
+		ADDB74E06B2AD3411F499710 /* CircularProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E056902F5B8C7097AD /* CircularProgress.swift */; };
+		ADDB74E075EB6D77BED35580 /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E083C1DABBDCCD2391 /* StatCard.swift */; };
+		ADDB74E077342308EE730BA6 /* SequenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E06A1B104C8E2F9528 /* SequenceTests.swift */; };
+		ADDB74E07B03683DA6D7726A /* PracticeSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E04644EA876510967D /* PracticeSession.swift */; };
+		ADDB74E092C2230B4B1CE8B8 /* PracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0ECD22B60DEEAD2DA /* PracticeView.swift */; };
+		ADDB74E095A14BBA0040F54F /* ThemeModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0C38DEF42E624A3C4 /* ThemeModifier.swift */; };
+		ADDB74E09ABE0D1B7A048004 /* NadiShuddhiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E026D8F4D5D32A6806 /* NadiShuddhiApp.swift */; };
+		ADDB74E0BB47397C6BEFCB07 /* StatisticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E016F83222FB51DD13 /* StatisticsViewModel.swift */; };
+		ADDB74E0C76F2E5B74BB2316 /* BreathingPattern.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0005E8DB1DE77DB4F /* BreathingPattern.swift */; };
+		ADDB74E0C842F8C025202289 /* LotusLogo.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E028BE0DD5C00345F2 /* LotusLogo.swift */; };
+		ADDB74E0CB09C78D1E06DC2B /* BreathingRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E094CB00695B81C053 /* BreathingRing.swift */; };
+		ADDB74E0E26FF939427273E3 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E03EF87EA93B6E505A /* StatisticsView.swift */; };
+		ADDB74E0F478B81D93D60B2A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E09EBC989753782DF7 /* SettingsView.swift */; };
+		ADDB74E0F71DC127D591B554 /* CapacityTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E076C4964630CA1F77 /* CapacityTestView.swift */; };
+		ADDB74E0FABB8F49CCB64A8F /* SessionRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E002062C9A7F2598B8 /* SessionRepository.swift */; };
+		ADDB74E0FD0AB29940ADE168 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDB74E0B5165765C3BD1A89 /* HomeViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		ADDB74E0CE78ADDF33109B68 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ADDB74E098F54143AB4E86B2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ADDB74E02FE3FBD7A51C361D;
+			remoteInfo = NadiShuddhi;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		ADDB74E0005E8DB1DE77DB4F /* BreathingPattern.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BreathingPattern.swift; path = NadiShuddhi/Models/BreathingPattern.swift; sourceTree = "<group>"; };
+		ADDB74E002062C9A7F2598B8 /* SessionRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SessionRepository.swift; path = NadiShuddhi/Services/SessionRepository.swift; sourceTree = "<group>"; };
+		ADDB74E016F83222FB51DD13 /* StatisticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StatisticsViewModel.swift; path = NadiShuddhi/ViewModels/StatisticsViewModel.swift; sourceTree = "<group>"; };
+		ADDB74E01975CD78198E4F94 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = NadiShuddhi/Assets.xcassets; sourceTree = "<group>"; };
+		ADDB74E026D8F4D5D32A6806 /* NadiShuddhiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NadiShuddhiApp.swift; path = NadiShuddhi/App/NadiShuddhiApp.swift; sourceTree = "<group>"; };
+		ADDB74E028BE0DD5C00345F2 /* LotusLogo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LotusLogo.swift; path = NadiShuddhi/Views/Components/LotusLogo.swift; sourceTree = "<group>"; };
+		ADDB74E03ACD4FCE2926083C /* NadiShuddhiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NadiShuddhiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		ADDB74E03EF87EA93B6E505A /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StatisticsView.swift; path = NadiShuddhi/Views/StatisticsView.swift; sourceTree = "<group>"; };
+		ADDB74E04644EA876510967D /* PracticeSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PracticeSession.swift; path = NadiShuddhi/Models/PracticeSession.swift; sourceTree = "<group>"; };
+		ADDB74E056902F5B8C7097AD /* CircularProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CircularProgress.swift; path = NadiShuddhi/Views/Components/CircularProgress.swift; sourceTree = "<group>"; };
+		ADDB74E0595C479D7AC91F29 /* NadiShuddhi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NadiShuddhi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ADDB74E0625FFD81BF469700 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HapticManager.swift; path = NadiShuddhi/Services/HapticManager.swift; sourceTree = "<group>"; };
+		ADDB74E069325A8C1A4180E8 /* BreathingCapacity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BreathingCapacity.swift; path = NadiShuddhi/Models/BreathingCapacity.swift; sourceTree = "<group>"; };
+		ADDB74E06A1B104C8E2F9528 /* SequenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SequenceTests.swift; path = NadiShuddhiTests/SequenceTests.swift; sourceTree = "<group>"; };
+		ADDB74E074EAF3A141760148 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DesignSystem.swift; path = NadiShuddhi/Views/Components/DesignSystem.swift; sourceTree = "<group>"; };
+		ADDB74E076C4964630CA1F77 /* CapacityTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CapacityTestView.swift; path = NadiShuddhi/Views/CapacityTestView.swift; sourceTree = "<group>"; };
+		ADDB74E081C15CB73F23CDA4 /* BreathingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BreathingEngine.swift; path = NadiShuddhi/Services/BreathingEngine.swift; sourceTree = "<group>"; };
+		ADDB74E083C1DABBDCCD2391 /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StatCard.swift; path = NadiShuddhi/Views/Components/StatCard.swift; sourceTree = "<group>"; };
+		ADDB74E08888C354709879C2 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = WelcomeView.swift; path = NadiShuddhi/Views/WelcomeView.swift; sourceTree = "<group>"; };
+		ADDB74E08BB8842EF4EFB238 /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AudioManager.swift; path = NadiShuddhi/Services/AudioManager.swift; sourceTree = "<group>"; };
+		ADDB74E094CB00695B81C053 /* BreathingRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BreathingRing.swift; path = NadiShuddhi/Views/Components/BreathingRing.swift; sourceTree = "<group>"; };
+		ADDB74E09EBC989753782DF7 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = NadiShuddhi/Views/SettingsView.swift; sourceTree = "<group>"; };
+		ADDB74E0B248FE49C3F24A91 /* BreathingEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BreathingEngineTests.swift; path = NadiShuddhiTests/BreathingEngineTests.swift; sourceTree = "<group>"; };
+		ADDB74E0B5165765C3BD1A89 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HomeViewModel.swift; path = NadiShuddhi/ViewModels/HomeViewModel.swift; sourceTree = "<group>"; };
+		ADDB74E0C38DEF42E624A3C4 /* ThemeModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ThemeModifier.swift; path = NadiShuddhi/Views/Components/ThemeModifier.swift; sourceTree = "<group>"; };
+		ADDB74E0C58A060B23D28A1D /* UserPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = UserPreferences.swift; path = NadiShuddhi/Models/UserPreferences.swift; sourceTree = "<group>"; };
+		ADDB74E0CA78F27CC284C9C7 /* CapacityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CapacityTests.swift; path = NadiShuddhiTests/CapacityTests.swift; sourceTree = "<group>"; };
+		ADDB74E0CB60C7BFE8CA7D5E /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HomeView.swift; path = NadiShuddhi/Views/HomeView.swift; sourceTree = "<group>"; };
+		ADDB74E0CF836E59A436FE0A /* SessionRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SessionRow.swift; path = NadiShuddhi/Views/Components/SessionRow.swift; sourceTree = "<group>"; };
+		ADDB74E0D248057ACD48BEBC /* SessionRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SessionRepositoryTests.swift; path = NadiShuddhiTests/SessionRepositoryTests.swift; sourceTree = "<group>"; };
+		ADDB74E0DC38DEF259128F34 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NotificationManager.swift; path = NadiShuddhi/Services/NotificationManager.swift; sourceTree = "<group>"; };
+		ADDB74E0E75C73744E846761 /* PracticeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PracticeViewModel.swift; path = NadiShuddhi/ViewModels/PracticeViewModel.swift; sourceTree = "<group>"; };
+		ADDB74E0ECD22B60DEEAD2DA /* PracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PracticeView.swift; path = NadiShuddhi/Views/PracticeView.swift; sourceTree = "<group>"; };
+		ADDB74E0EEB7BF60FC649EE0 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsViewModel.swift; path = NadiShuddhi/ViewModels/SettingsViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		ADDB74E053661C8FAD3DFC9D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ADDB74E06418657DD4F5A9C9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ADDB74E00555BD284D6A3F39 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				ADDB74E079C3C85C47F3B3FF /* Components */,
+				ADDB74E08888C354709879C2 /* WelcomeView.swift */,
+				ADDB74E0CB60C7BFE8CA7D5E /* HomeView.swift */,
+				ADDB74E0ECD22B60DEEAD2DA /* PracticeView.swift */,
+				ADDB74E03EF87EA93B6E505A /* StatisticsView.swift */,
+				ADDB74E09EBC989753782DF7 /* SettingsView.swift */,
+				ADDB74E076C4964630CA1F77 /* CapacityTestView.swift */,
+			);
+			name = Views;
+			sourceTree = "<group>";
+		};
+		ADDB74E0305E60C37FFF4DA1 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				ADDB74E0B5165765C3BD1A89 /* HomeViewModel.swift */,
+				ADDB74E0E75C73744E846761 /* PracticeViewModel.swift */,
+				ADDB74E016F83222FB51DD13 /* StatisticsViewModel.swift */,
+				ADDB74E0EEB7BF60FC649EE0 /* SettingsViewModel.swift */,
+			);
+			name = ViewModels;
+			sourceTree = "<group>";
+		};
+		ADDB74E04B48653AF5A0B20C /* NadiShuddhi */ = {
+			isa = PBXGroup;
+			children = (
+				ADDB74E0EB086F5C2A2F3BA8 /* Models */,
+				ADDB74E0D93CD2CFD3FDFB47 /* Services */,
+				ADDB74E0305E60C37FFF4DA1 /* ViewModels */,
+				ADDB74E00555BD284D6A3F39 /* Views */,
+				ADDB74E026D8F4D5D32A6806 /* NadiShuddhiApp.swift */,
+				ADDB74E01975CD78198E4F94 /* Assets.xcassets */,
+			);
+			name = NadiShuddhi;
+			sourceTree = "<group>";
+		};
+		ADDB74E04FDE57E4B72FFCEE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ADDB74E0595C479D7AC91F29 /* NadiShuddhi.app */,
+				ADDB74E03ACD4FCE2926083C /* NadiShuddhiTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ADDB74E05915DC3882CE4C69 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		ADDB74E079C3C85C47F3B3FF /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				ADDB74E028BE0DD5C00345F2 /* LotusLogo.swift */,
+				ADDB74E094CB00695B81C053 /* BreathingRing.swift */,
+				ADDB74E056902F5B8C7097AD /* CircularProgress.swift */,
+				ADDB74E083C1DABBDCCD2391 /* StatCard.swift */,
+				ADDB74E0CF836E59A436FE0A /* SessionRow.swift */,
+				ADDB74E0C38DEF42E624A3C4 /* ThemeModifier.swift */,
+				ADDB74E074EAF3A141760148 /* DesignSystem.swift */,
+			);
+			name = Components;
+			sourceTree = "<group>";
+		};
+		ADDB74E0D93CD2CFD3FDFB47 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				ADDB74E081C15CB73F23CDA4 /* BreathingEngine.swift */,
+				ADDB74E08BB8842EF4EFB238 /* AudioManager.swift */,
+				ADDB74E0625FFD81BF469700 /* HapticManager.swift */,
+				ADDB74E0DC38DEF259128F34 /* NotificationManager.swift */,
+				ADDB74E002062C9A7F2598B8 /* SessionRepository.swift */,
+			);
+			name = Services;
+			sourceTree = "<group>";
+		};
+		ADDB74E0E1F97BA8A1EBCC74 /* NadiShuddhiTests */ = {
+			isa = PBXGroup;
+			children = (
+				ADDB74E0B248FE49C3F24A91 /* BreathingEngineTests.swift */,
+				ADDB74E06A1B104C8E2F9528 /* SequenceTests.swift */,
+				ADDB74E0D248057ACD48BEBC /* SessionRepositoryTests.swift */,
+				ADDB74E0CA78F27CC284C9C7 /* CapacityTests.swift */,
+			);
+			name = NadiShuddhiTests;
+			sourceTree = "<group>";
+		};
+		ADDB74E0EB086F5C2A2F3BA8 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				ADDB74E0005E8DB1DE77DB4F /* BreathingPattern.swift */,
+				ADDB74E04644EA876510967D /* PracticeSession.swift */,
+				ADDB74E0C58A060B23D28A1D /* UserPreferences.swift */,
+				ADDB74E069325A8C1A4180E8 /* BreathingCapacity.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		ADDB74E0FECB442E6535C420 = {
+			isa = PBXGroup;
+			children = (
+				ADDB74E04B48653AF5A0B20C /* NadiShuddhi */,
+				ADDB74E0E1F97BA8A1EBCC74 /* NadiShuddhiTests */,
+				ADDB74E05915DC3882CE4C69 /* Frameworks */,
+				ADDB74E04FDE57E4B72FFCEE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ADDB74E02FE3FBD7A51C361D /* NadiShuddhi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ADDB74E03233052A5440452A /* Build configuration list for PBXNativeTarget "NadiShuddhi" */;
+			buildPhases = (
+				ADDB74E06AAAFC03CFCF19D7 /* Sources */,
+				ADDB74E053661C8FAD3DFC9D /* Frameworks */,
+				ADDB74E0148A55B5FBC1EE60 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NadiShuddhi;
+			productName = NadiShuddhi;
+			productReference = ADDB74E0595C479D7AC91F29 /* NadiShuddhi.app */;
+			productType = "com.apple.product-type.application";
+		};
+		ADDB74E045C98D5FCE3016A4 /* NadiShuddhiTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ADDB74E0AE4CC12F197262D8 /* Build configuration list for PBXNativeTarget "NadiShuddhiTests" */;
+			buildPhases = (
+				ADDB74E04612BFC6D5D9FDCC /* Sources */,
+				ADDB74E06418657DD4F5A9C9 /* Frameworks */,
+				ADDB74E0FE2E6B22BBC1BFEA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ADDB74E0CC1E7A1C36CA2842 /* PBXTargetDependency */,
+			);
+			name = NadiShuddhiTests;
+			productName = NadiShuddhiTests;
+			productReference = ADDB74E03ACD4FCE2926083C /* NadiShuddhiTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ADDB74E098F54143AB4E86B2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2710;
+				TargetAttributes = {
+					ADDB74E02FE3FBD7A51C361D = {
+						CreatedOnToolsVersion = 15.0;
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					ADDB74E045C98D5FCE3016A4 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = ADDB74E02FE3FBD7A51C361D;
+					};
+				};
+			};
+			buildConfigurationList = ADDB74E04B65CC6BA12D8DB6 /* Build configuration list for PBXProject "NadiShuddhi" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ADDB74E0FECB442E6535C420;
+			productRefGroup = ADDB74E04FDE57E4B72FFCEE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ADDB74E02FE3FBD7A51C361D /* NadiShuddhi */,
+				ADDB74E045C98D5FCE3016A4 /* NadiShuddhiTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		ADDB74E0148A55B5FBC1EE60 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ADDB74E03338E72D156EEBD0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ADDB74E0FE2E6B22BBC1BFEA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ADDB74E04612BFC6D5D9FDCC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ADDB74E0441B0BC39D9DB203 /* BreathingEngineTests.swift in Sources */,
+				ADDB74E077342308EE730BA6 /* SequenceTests.swift in Sources */,
+				ADDB74E05101ABA70119B47B /* SessionRepositoryTests.swift in Sources */,
+				ADDB74E026FDC13C92A9C4C3 /* CapacityTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ADDB74E06AAAFC03CFCF19D7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ADDB74E09ABE0D1B7A048004 /* NadiShuddhiApp.swift in Sources */,
+				ADDB74E0C76F2E5B74BB2316 /* BreathingPattern.swift in Sources */,
+				ADDB74E07B03683DA6D7726A /* PracticeSession.swift in Sources */,
+				ADDB74E0654C30CDBC23E88F /* UserPreferences.swift in Sources */,
+				ADDB74E008A05906075F7E0F /* BreathingCapacity.swift in Sources */,
+				ADDB74E063CE997BB6DA1DE6 /* BreathingEngine.swift in Sources */,
+				ADDB74E010E74D74BFF8E714 /* AudioManager.swift in Sources */,
+				ADDB74E03ECFE9E9369E063B /* HapticManager.swift in Sources */,
+				ADDB74E043D46DF54F36B92B /* NotificationManager.swift in Sources */,
+				ADDB74E0FABB8F49CCB64A8F /* SessionRepository.swift in Sources */,
+				ADDB74E0FD0AB29940ADE168 /* HomeViewModel.swift in Sources */,
+				ADDB74E02D7E7513635E5CDF /* PracticeViewModel.swift in Sources */,
+				ADDB74E0BB47397C6BEFCB07 /* StatisticsViewModel.swift in Sources */,
+				ADDB74E04BE1DAD1B08F228C /* SettingsViewModel.swift in Sources */,
+				ADDB74E03325DFA07801F246 /* WelcomeView.swift in Sources */,
+				ADDB74E035F0E1D256621F4F /* HomeView.swift in Sources */,
+				ADDB74E092C2230B4B1CE8B8 /* PracticeView.swift in Sources */,
+				ADDB74E0E26FF939427273E3 /* StatisticsView.swift in Sources */,
+				ADDB74E0F478B81D93D60B2A /* SettingsView.swift in Sources */,
+				ADDB74E0F71DC127D591B554 /* CapacityTestView.swift in Sources */,
+				ADDB74E0C842F8C025202289 /* LotusLogo.swift in Sources */,
+				ADDB74E0CB09C78D1E06DC2B /* BreathingRing.swift in Sources */,
+				ADDB74E06B2AD3411F499710 /* CircularProgress.swift in Sources */,
+				ADDB74E075EB6D77BED35580 /* StatCard.swift in Sources */,
+				ADDB74E00E62348EDB42857F /* SessionRow.swift in Sources */,
+				ADDB74E095A14BBA0040F54F /* ThemeModifier.swift in Sources */,
+				ADDB74E03FC2070ABEF9C303 /* DesignSystem.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		ADDB74E0CC1E7A1C36CA2842 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ADDB74E02FE3FBD7A51C361D /* NadiShuddhi */;
+			targetProxy = ADDB74E0CE78ADDF33109B68 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		ADDB74E00DFC86CEC6068E50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.piyushsharma.nadishuddhi.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator maccatalyst";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NadiShuddhi.app/NadiShuddhi";
+			};
+			name = Release;
+		};
+		ADDB74E032C6B3FF434D2F2C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BLOCK_TYPE_IS_INVALID = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_PRAGMA_MODIFY = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_ACTUAL = YES_AGGRESSIVE;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ADDB74E04C309CC5EF720470 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.piyushsharma.nadishuddhi.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator maccatalyst";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NadiShuddhi.app/NadiShuddhi";
+			};
+			name = Debug;
+		};
+		ADDB74E05E56375F21584710 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = NadiShuddhi;
+				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.piyushsharma.nadishuddhi;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator maccatalyst dsym";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ADDB74E0AD44BE43B5776172 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BLOCK_TYPE_IS_INVALID = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_PRAGMA_MODIFY = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_ACTUAL = YES_AGGRESSIVE;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		ADDB74E0F8A521762181C881 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = NadiShuddhi;
+				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.piyushsharma.nadishuddhi;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator maccatalyst dsym";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		ADDB74E03233052A5440452A /* Build configuration list for PBXNativeTarget "NadiShuddhi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADDB74E0F8A521762181C881 /* Debug */,
+				ADDB74E05E56375F21584710 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ADDB74E04B65CC6BA12D8DB6 /* Build configuration list for PBXProject "NadiShuddhi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADDB74E0AD44BE43B5776172 /* Debug */,
+				ADDB74E032C6B3FF434D2F2C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ADDB74E0AE4CC12F197262D8 /* Build configuration list for PBXNativeTarget "NadiShuddhiTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADDB74E04C309CC5EF720470 /* Debug */,
+				ADDB74E00DFC86CEC6068E50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = ADDB74E098F54143AB4E86B2 /* Project object */;
+}
